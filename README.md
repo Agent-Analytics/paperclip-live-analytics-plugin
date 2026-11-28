@@ -18,6 +18,7 @@ Docs:
 - [Live behavior](./docs/live-behavior.md)
 - [Limits and troubleshooting](./docs/limits-and-troubleshooting.md)
 - [Maintainer notes](./docs/MAINTAINER.md)
+- [Agent Analytics skills for coding agents](https://github.com/Agent-Analytics/skills)
 
 ## Install in Paperclip
 
